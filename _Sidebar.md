@@ -16,5 +16,5 @@
    </ul>
 </details>
 <h3><a href="https://github.com/boostcampwm-2022/Web09/wiki/ground-rule">📜Ground Rule</a></h3>
-<h3><a href="">🏷Commit 컨벤션</a></h3>
+<h3><a href="https://github.com/boostcampwm-2022/Web09/wiki/convention">🏷Commit 컨벤션</a></h3>
 <h3><a href="">Git branch 전략</a></h3>
