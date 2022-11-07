@@ -1,7 +1,7 @@
 <h1>Home</h1>
 <details>
    <summary>
-   데일리 스크럼
+   👨‍👨‍👦‍👦데일리 스크럼
    </summary>
    <ul>
       <li><a href="https://github.com/boostcampwm-2022/Web09/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-07">2022-11-07</a></li>
@@ -9,12 +9,12 @@
 </details>
 <details>
    <summary>
-   스프린트 계획
+   📑스프린트 계획
    </summary>
    <ul>
       <li><a href="">1주차</a></li>
    </ul>
 </details>
-<h3><a href="">Ground Rule</a></h3>
-<h3><a href="">Commit 컨벤션</a></h3>
+<h3><a href="">📜Ground Rule</a></h3>
+<h3><a href="">🏷Commit 컨벤션</a></h3>
 <h3><a href="">Git branch 전략</a></h3>
