@@ -1,6 +1,8 @@
 <h1>Home</h1>
-<h2>데일리 스크럼</h2>
 <details>
+   <summary>
+   데일리 스크럼
+   </summary>
    <ul>
       <li><a href="/">2022-11-07</li>
    </ul>
