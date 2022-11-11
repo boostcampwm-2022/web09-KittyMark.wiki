@@ -12,18 +12,18 @@
 </details>
 <details>
    <summary>
-   🗓팀 회고
+   📑스프린트 계획
    </summary>
    <ul>
-      <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D%5D-Week-1">Week 1</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/Web09/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-1%EC%A3%BC%EC%B0%A8">Week 1</a></li>
    </ul>
 </details>
 <details>
    <summary>
-   📑스프린트 계획
+   🗓팀회고
    </summary>
    <ul>
-      <li><a href="https://github.com/boostcampwm-2022/Web09/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D%5D-Week-1">Week 1</a></li>
    </ul>
 </details>
 <h3><a href="https://github.com/boostcampwm-2022/Web09/wiki/ground-rule">📜Ground Rule</a></h3>
