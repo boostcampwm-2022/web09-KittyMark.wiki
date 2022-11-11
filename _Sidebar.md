@@ -1,7 +1,7 @@
 <h1>Home</h1>
 <details>
    <summary>
-   👨‍👨‍👦‍👦데일리 스크럼
+   👨‍👨‍👦‍👦 데일리 스크럼
    </summary>
    <ul>
       <li><a href="https://github.com/boostcampwm-2022/Web09/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-07">2022-11-07</a></li>
@@ -12,7 +12,7 @@
 </details>
 <details>
    <summary>
-   📑스프린트 계획
+   📑 스프린트 계획
    </summary>
    <ul>
       <li><a href="https://github.com/boostcampwm-2022/Web09/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-1%EC%A3%BC%EC%B0%A8">Week 1</a></li>
@@ -20,7 +20,7 @@
 </details>
 <details>
    <summary>
-   🗓팀회고
+   🗓 회고록
    </summary>
    <ul>
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D%5D-Week-1">Week 1</a></li>
