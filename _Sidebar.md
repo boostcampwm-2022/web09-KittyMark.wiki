@@ -12,6 +12,14 @@
 </details>
 <details>
    <summary>
+   🗓팀회고
+   </summary>
+   <ul>
+      <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D%5D-Week-1">Week 1</a></li>
+   </ul>
+</details>
+<details>
+   <summary>
    📑스프린트 계획
    </summary>
    <ul>
