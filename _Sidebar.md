@@ -29,11 +29,8 @@
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D%5D-Week-1">Week 1</a></li>
    </ul>
 </details>
-<details>
-   <summary>
-   <h3><a href="https://docs.google.com/spreadsheets/d/18T5d3AXnZZ9pLfLomCuswxMANmP2dX0Ufoje-Nk6ERM/edit#gid=0"> 👨‍👨‍👦‍👦 Backlog 
-   </summary>
-</details>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/18T5d3AXnZZ9pLfLomCuswxMANmP2dX0Ufoje-Nk6ERM/edit#gid=0"> 👨‍👨‍👦‍👦 Backlog 
 <h3><a href="https://github.com/boostcampwm-2022/Web09/wiki/ground-rule">📜Ground Rule</a></h3>
 <h3><a href="https://github.com/boostcampwm-2022/Web09/wiki/convention">🏷Commit message 형식</a></h3>
 <h3><a href="https://github.com/boostcampwm-2022/Web09/wiki/git-branch-%EC%A0%84%EB%9E%B5">📕Git branch 전략</a></h3>
