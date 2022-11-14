@@ -16,7 +16,9 @@
    </summary>
    <ul>
       <li><a href="https://github.com/boostcampwm-2022/Web09/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-1%EC%A3%BC%EC%B0%A8">Week 1</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-2%EC%A3%BC%EC%B0%A8">Week 1</a></li>
    </ul>
+
 </details>
 <details>
    <summary>
