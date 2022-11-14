@@ -30,7 +30,7 @@
    </ul>
 </details>
 
-<h3><a href="https://docs.google.com/spreadsheets/d/18T5d3AXnZZ9pLfLomCuswxMANmP2dX0Ufoje-Nk6ERM/edit#gid=0"> 👨‍👨‍👦‍👦 Backlog 
+<h3><a href="https://docs.google.com/spreadsheets/d/18T5d3AXnZZ9pLfLomCuswxMANmP2dX0Ufoje-Nk6ERM/edit#gid=0">🚩Backlog 
 <h3><a href="https://github.com/boostcampwm-2022/Web09/wiki/ground-rule">📜Ground Rule</a></h3>
 <h3><a href="https://github.com/boostcampwm-2022/Web09/wiki/convention">🏷Commit message 형식</a></h3>
 <h3><a href="https://github.com/boostcampwm-2022/Web09/wiki/git-branch-%EC%A0%84%EB%9E%B5">📕Git branch 전략</a></h3>
