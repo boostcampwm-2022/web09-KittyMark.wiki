@@ -16,6 +16,7 @@
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-22">2022-11-22</li>
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-23">2022-11-23</li>
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-24">2022-11-24</li>
+      <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-28">2022-11-25</li>
    </ul>
 </details>
 <details>
