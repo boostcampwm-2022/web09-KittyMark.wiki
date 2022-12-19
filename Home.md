@@ -1,4 +1,4 @@
-[노션](https://energetic-pyjama-59d.notion.site/Kitty-Mark-19795f02554044e2a54faf15bc57a424)
+[노션](https://energetic-pyjama-59d.notion.site/Kitty-Mark-5d3658fb2dcf4c3eaf358d6f77b5e512)
 
 ## 팀원
 
