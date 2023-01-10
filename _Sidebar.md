@@ -37,6 +37,7 @@
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2023-1-3">2023-01-03</a></li>
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2023-01-04">2023-01-04</a></li>
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2023-1-5">2023-01-05</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2023-1-10">2023-01-10</a></li>
    </ul>
 </details>
 <details>
