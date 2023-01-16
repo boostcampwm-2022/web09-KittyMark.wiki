@@ -53,6 +53,7 @@
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-6%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D">Week 6</a></li>
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-7%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D">Week 7</a></li>
       <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-8%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D">Week 8</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web09-KittyMark/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-9%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D">Week 9</a></li>
    </ul>
 
 </details>
